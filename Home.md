@@ -1,1 +1,3 @@
-Welcome to the ideal-groove-box wiki!
+
+
+[[アーキテクチャ構成図]]
